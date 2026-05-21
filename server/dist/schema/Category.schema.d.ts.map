@@ -1,0 +1,1 @@
+{"version":3,"file":"Category.schema.d.ts","sourceRoot":"","sources":["../../src/schema/Category.schema.ts"],"names":[],"mappings":"AAAA,OAAiB,EAAE,KAAK,EAAyB,MAAM,UAAU,CAAC;AAElE,MAAM,WAAW,aAAa;IAC1B,YAAY,EAAE,MAAM,CAAC;IACrB,WAAW,CAAC,EAAE,MAAM,CAAC;CACxB;AAQD,eAAO,MAAM,iBAAiB,EAAC,KAAK,CAAC,aAAa,CAAsF,CAAC"}
